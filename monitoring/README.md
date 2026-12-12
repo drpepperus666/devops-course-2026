@@ -5,6 +5,7 @@ This directory contains the Docker Compose stack, Prometheus scrape configuratio
 ## Requirements
 
 - Docker Engine with Docker Compose V2
+- Grafana 13.4.0 (the pinned image version; the provisioned dashboard has been verified in the browser)
 - Linux host / dedicated Ubuntu 24.04 VM with rootful Docker
 - Ports 3000, 9090, 9100, and 18080 available on the host
 

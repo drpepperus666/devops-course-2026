@@ -13,7 +13,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:13.2.4-ubuntu
+    image: grafana/grafana:13.4.0-ubuntu
     network_mode: host
     environment:
       GF_SERVER_HTTP_ADDR: "127.0.0.1"
